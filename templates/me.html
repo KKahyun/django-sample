@@ -6,6 +6,9 @@
 
     <p>사용자: <b>{{ username }}</b></p>
     <p>그룹: <b>{{ groups|join:", " }}</b></p>
+    <p>슈퍼유저: <b>{{ is_superuser }}</b></p>
+    <p>스태프(/admin 접근): <b>{{ is_staff }}</b></p>
+
 
     {% if is_manager %}
       <p style="color:green"><b>Manager 권한이 있습니다.</b></p>
@@ -14,5 +17,18 @@
     {% endif %}
 
     <p><a href="/logout/">로그아웃</a></p>
+
+    <hr />
+
+    <h2>역할별 페이지 테스트</h2>
+    <ul>
+      <li><a href="/role/manager/">Manager 전용</a></li>
+      <li><a href="/role/trainer/">Trainer 전용</a></li>
+      <li><a href="/role/resident/">Resident 전용</a></li>
+      <li><a href="/role/guest/">Guest 전용</a></li>
+    </ul>
+
+    <!-- <p><a href="/manager/">Manager 전용 페이지 가기</a></p> -->
+
   </body>
 </html>
