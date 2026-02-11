@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8" /><title>내 정보</title></head>
+  <body>
+    <h1>로그인 정보</h1>
+
+    <p>사용자: <b>{{ username }}</b></p>
+    <p>그룹: <b>{{ groups|join:", " }}</b></p>
+
+    {% if is_manager %}
+      <p style="color:green"><b>Manager 권한이 있습니다.</b></p>
+    {% else %}
+      <p style="color:orange"><b>Manager 권한이 없습니다.</b></p>
+    {% endif %}
+
+    <p><a href="/logout/">로그아웃</a></p>
+  </body>
+</html>

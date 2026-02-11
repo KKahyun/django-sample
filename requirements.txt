@@ -1,0 +1,5 @@
+asgiref==3.11.0
+-e git+https://github.com/django/django.git@5798f4bb1750f68d3bfbaa75020db7fa02b4db15#egg=Django
+django-debug-toolbar==6.2.0
+sqlparse==0.5.5
+Django==6.1.dev20260202195330
